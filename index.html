@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teoria Geral da Pena - Material de Estudo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header fixo -->
+    <header class="header">
+        <div class="header-content">
+            <h1><i class="fas fa-balance-scale"></i> Teoria Geral da Pena</h1>
+            <div class="header-controls">
+                <button id="theme-toggle" class="btn btn--outline btn--sm">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <span class="progress-text" id="progress-text">0% concluído</span>
+        </div>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h3>Navegação</h3>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#conceitos" class="nav-link active" data-section="conceitos">
+                        <i class="fas fa-book-open"></i> Conceitos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#finalidades" class="nav-link" data-section="finalidades">
+                        <i class="fas fa-bullseye"></i> Finalidades
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#principios" class="nav-link" data-section="principios">
+                        <i class="fas fa-star"></i> Princípios
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#especies" class="nav-link" data-section="especies">
+                        <i class="fas fa-list-ul"></i> Espécies de Penas
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#penas-proibidas" class="nav-link" data-section="penas-proibidas">
+                        <i class="fas fa-ban"></i> Penas Proibidas
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#dosimetria" class="nav-link" data-section="dosimetria">
+                        <i class="fas fa-calculator"></i> Dosimetria
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#fases-aplicacao" class="nav-link" data-section="fases-aplicacao">
+                        <i class="fas fa-tasks"></i> Fases de Aplicação
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#quiz" class="nav-link" data-section="quiz">
+                        <i class="fas fa-question-circle"></i> Quiz
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resumo" class="nav-link" data-section="resumo">
+                        <i class="fas fa-clipboard-check"></i> Resumo
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Conteúdo principal -->
+        <main class="main-content" id="main-content">
+            
+            <!-- Seção: Conceitos -->
+            <section id="conceitos" class="content-section active">
+                <div class="section-header">
+                    <h2><i class="fas fa-book-open"></i> Conceitos</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="conceitos">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="card definition-card">
+                    <div class="card__body">
+                        <h3><i class="fas fa-gavel"></i> Definição de Pena</h3>
+                        <blockquote class="legal-definition">
+                            "Pena é a sanção penal aplicada pelo Estado ao culpado pela prática de infração penal, consistente em privação ou restrição de bens jurídicos."
+                        </blockquote>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3><i class="fas fa-road"></i> Vias do Direito Penal</h3>
+                        <div class="vias-grid">
+                            <div class="via-item">
+                                <div class="via-number">1ª</div>
+                                <div class="via-content">
+                                    <h4>Via: Pena</h4>
+                                    <p>Sanção principal aplicada ao culpado</p>
+                                </div>
+                            </div>
+                            <div class="via-item">
+                                <div class="via-number">2ª</div>
+                                <div class="via-content">
+                                    <h4>Via: Medida de Segurança</h4>
+                                    <p>Aplicada ao inimputável</p>
+                                </div>
+                            </div>
+                            <div class="via-item">
+                                <div class="via-number">3ª</div>
+                                <div class="via-content">
+                                    <h4>Via: Reparação do Dano</h4>
+                                    <p>Justiça restaurativa</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Finalidades -->
+            <section id="finalidades" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-bullseye"></i> Finalidades da Pena</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="finalidades">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="finalidades-container">
+                    <div class="card teoria-card">
+                        <div class="card__body">
+                            <h3><i class="fas fa-hammer"></i> Teoria Absolutista</h3>
+                            <p><strong>Retribuição</strong> – pena como castigo proporcional ao delito.</p>
+                            <div class="teoria-tag absolutista">Retribuição</div>
+                        </div>
+                    </div>
+
+                    <div class="card teoria-card">
+                        <div class="card__body">
+                            <h3><i class="fas fa-shield-alt"></i> Teoria Relativista</h3>
+                            <div class="relativista-grid">
+                                <div class="relativista-item">
+                                    <h4>Geral Positiva</h4>
+                                    <p>Reafirmação da vigência da norma – efeito pedagógico</p>
+                                </div>
+                                <div class="relativista-item">
+                                    <h4>Geral Negativa</h4>
+                                    <p>Intimidação coletiva (preventivo-geral)</p>
+                                </div>
+                                <div class="relativista-item">
+                                    <h4>Especial Positiva</h4>
+                                    <p>Ressocialização do condenado</p>
+                                </div>
+                                <div class="relativista-item">
+                                    <h4>Especial Negativa</h4>
+                                    <p>Prevenir reincidência (inocuização)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card teoria-card">
+                        <div class="card__body">
+                            <h3><i class="fas fa-balance-scale"></i> Teoria Mista</h3>
+                            <p>Combina retribuição e prevenção</p>
+                            <blockquote class="artigo-ref">
+                                Art. 59 CP: "necessária e suficiente à reprovação e prevenção do crime"
+                            </blockquote>
+                            <div class="teoria-tag mista">Retribuição + Prevenção</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Princípios -->
+            <section id="principios" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-star"></i> Princípios Constitucionais</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="principios">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="principios-container">
+                    <div class="mnemonico-header">
+                        <h3>Mnemônico: L.P.I.P.H.N</h3>
+                        <div class="mnemonico-letters">
+                            <span class="mnemonico-letter">L</span>
+                            <span class="mnemonico-letter">P</span>
+                            <span class="mnemonico-letter">I</span>
+                            <span class="mnemonico-letter">P</span>
+                            <span class="mnemonico-letter">H</span>
+                            <span class="mnemonico-letter">N</span>
+                        </div>
+                    </div>
+
+                    <div class="principios-grid">
+                        <div class="card principio-card">
+                            <div class="card__body">
+                                <div class="principio-header">
+                                    <span class="principio-letter">L</span>
+                                    <h4>Legalidade/Anterioridade</h4>
+                                </div>
+                                <p>Pena só prevista em lei anterior ao fato (art.5º XXXIX CF)</p>
+                            </div>
+                        </div>
+
+                        <div class="card principio-card">
+                            <div class="card__body">
+                                <div class="principio-header">
+                                    <span class="principio-letter">P</span>
+                                    <h4>Personalidade/Intransmissibilidade</h4>
+                                </div>
+                                <p>Nenhuma pena passa da pessoa do condenado (art.5º XLV)</p>
+                            </div>
+                        </div>
+
+                        <div class="card principio-card">
+                            <div class="card__body">
+                                <div class="principio-header">
+                                    <span class="principio-letter">I</span>
+                                    <h4>Individualização</h4>
+                                </div>
+                                <p>Cômputo legislativo, judicial e executório da pena (art.5º XLVI)</p>
+                            </div>
+                        </div>
+
+                        <div class="card principio-card">
+                            <div class="card__body">
+                                <div class="principio-header">
+                                    <span class="principio-letter">P</span>
+                                    <h4>Proporcionalidade</h4>
+                                </div>
+                                <p>Adequação entre gravidade do delito e sanção</p>
+                            </div>
+                        </div>
+
+                        <div class="card principio-card">
+                            <div class="card__body">
+                                <div class="principio-header">
+                                    <span class="principio-letter">H</span>
+                                    <h4>Humanização</h4>
+                                </div>
+                                <p>Vedação de penas cruéis, de morte (salvo guerra), perpétuas, trabalhos forçados, banimento (art.5º XLVII)</p>
+                            </div>
+                        </div>
+
+                        <div class="card principio-card">
+                            <div class="card__body">
+                                <div class="principio-header">
+                                    <span class="principio-letter">N</span>
+                                    <h4>Ne bis in idem</h4>
+                                </div>
+                                <p>Proibição de dupla punição pelo mesmo fato</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Espécies de Penas -->
+            <section id="especies" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-list-ul"></i> Espécies de Penas</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="especies">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="especies-grid">
+                    <div class="card especie-card">
+                        <div class="card__body">
+                            <h3><i class="fas fa-lock"></i> Privativa de Liberdade</h3>
+                            <ul class="subtipos-list">
+                                <li><strong>Reclusão</strong> - crimes mais graves</li>
+                                <li><strong>Detenção</strong> - crimes menos graves</li>
+                                <li><strong>Prisão Simples</strong> - contravenções</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card especie-card">
+                        <div class="card__body">
+                            <h3><i class="fas fa-hand-paper"></i> Restritiva de Direitos</h3>
+                            <ul class="subtipos-list">
+                                <li><strong>Prestação de serviços</strong> à comunidade</li>
+                                <li><strong>Limitação</strong> de fim de semana</li>
+                                <li><strong>Interdição</strong> de direitos</li>
+                                <li><strong>Prestação</strong> pecuniária</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card especie-card">
+                        <div class="card__body">
+                            <h3><i class="fas fa-dollar-sign"></i> Multa</h3>
+                            <p>Sanção pecuniária aplicada conforme sistema de dias-multa</p>
+                            <div class="multa-info">
+                                <span class="info-tag">Autônoma ou cumulativa</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card regimes-card">
+                    <div class="card__body">
+                        <h3><i class="fas fa-layer-group"></i> Regimes de Cumprimento</h3>
+                        <div class="regimes-grid">
+                            <div class="regime-item fechado">
+                                <h4>Fechado</h4>
+                                <p>Estabelecimento de segurança máxima ou média</p>
+                            </div>
+                            <div class="regime-item semiaberto">
+                                <h4>Semiaberto</h4>
+                                <p>Colônia agrícola, industrial ou estabelecimento similar</p>
+                            </div>
+                            <div class="regime-item aberto">
+                                <h4>Aberto</h4>
+                                <p>Casa de albergado ou estabelecimento adequado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Penas Proibidas -->
+            <section id="penas-proibidas" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-ban"></i> Penas Proibidas</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="penas-proibidas">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="card constitutional-card">
+                    <div class="card__body">
+                        <h3><i class="fas fa-scroll"></i> Art. 5º, XLVII da Constituição Federal</h3>
+                        <p class="artigo-text">Não haverá penas de:</p>
+                        
+                        <div class="penas-proibidas-grid">
+                            <div class="pena-proibida-item">
+                                <i class="fas fa-skull-crossbones proibida-icon"></i>
+                                <h4>Morte</h4>
+                                <p><em>Salvo em caso de guerra declarada</em></p>
+                            </div>
+                            
+                            <div class="pena-proibida-item">
+                                <i class="fas fa-infinity proibida-icon"></i>
+                                <h4>Perpétua</h4>
+                                <p>Prisão sem limite temporal</p>
+                            </div>
+                            
+                            <div class="pena-proibida-item">
+                                <i class="fas fa-hammer proibida-icon"></i>
+                                <h4>Trabalhos Forçados</h4>
+                                <p>Trabalho obrigatório</p>
+                            </div>
+                            
+                            <div class="pena-proibida-item">
+                                <i class="fas fa-plane-departure proibida-icon"></i>
+                                <h4>Banimento</h4>
+                                <p>Expulsão definitiva do território</p>
+                            </div>
+                            
+                            <div class="pena-proibida-item">
+                                <i class="fas fa-fist-raised proibida-icon"></i>
+                                <h4>Cruéis</h4>
+                                <p>Que causem sofrimento desnecessário</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Dosimetria -->
+            <section id="dosimetria" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-calculator"></i> Dosimetria - Método Trifásico</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="dosimetria">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="card method-card">
+                    <div class="card__body">
+                        <h3><i class="fas fa-user-graduate"></i> Método Trifásico de Nelson Hungria</h3>
+                        <p>Sistema adotado pelo Código Penal para aplicação da pena</p>
+                    </div>
+                </div>
+
+                <div class="fases-container">
+                    <div class="card fase-card primeira">
+                        <div class="card__body">
+                            <div class="fase-header">
+                                <span class="fase-number">1ª</span>
+                                <h4>Pena-base</h4>
+                            </div>
+                            <p><strong>Elementos:</strong> Oito circunstâncias judiciais (art.59)</p>
+                            <ul class="circunstancias-list">
+                                <li>Culpabilidade</li>
+                                <li>Antecedentes</li>
+                                <li>Conduta social</li>
+                                <li>Personalidade do agente</li>
+                                <li>Motivos</li>
+                                <li>Circunstâncias</li>
+                                <li>Consequências</li>
+                                <li>Comportamento da vítima</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card fase-card segunda">
+                        <div class="card__body">
+                            <div class="fase-header">
+                                <span class="fase-number">2ª</span>
+                                <h4>Atenuantes/Agravantes</h4>
+                            </div>
+                            <p><strong>Elementos:</strong> arts. 61-66, respeitando as margens</p>
+                            <div class="principio-margens">
+                                <strong>Princípio das Margens:</strong> Não pode ultrapassar os limites mínimo e máximo do tipo penal
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card fase-card terceira">
+                        <div class="card__body">
+                            <div class="fase-header">
+                                <span class="fase-number">3ª</span>
+                                <h4>Causas de aumento/diminuição</h4>
+                            </div>
+                            <p><strong>Elementos:</strong> Cálculo por frações (1/6 etc.)</p>
+                            <div class="observacao">
+                                <strong>Observação:</strong> Podem ultrapassar os limites do tipo penal
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Fases de Aplicação -->
+            <section id="fases-aplicacao" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-tasks"></i> Fases de Aplicação da Pena</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="fases-aplicacao">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="fluxo-container">
+                    <div class="fluxo-item">
+                        <div class="fluxo-box primeira-fase">
+                            <h4>1. Fixação da Pena-base</h4>
+                            <p>Aplicação das circunstâncias judiciais</p>
+                        </div>
+                        <div class="fluxo-arrow">↓</div>
+                    </div>
+
+                    <div class="fluxo-item">
+                        <div class="fluxo-box segunda-fase">
+                            <h4>2. Pena Intermediária</h4>
+                            <p>Aplicação de atenuantes e agravantes</p>
+                        </div>
+                        <div class="fluxo-arrow">↓</div>
+                    </div>
+
+                    <div class="fluxo-item">
+                        <div class="fluxo-box terceira-fase">
+                            <h4>3. Pena Definitiva</h4>
+                            <p>Aplicação de causas de aumento/diminuição</p>
+                        </div>
+                        <div class="fluxo-arrow">↓</div>
+                    </div>
+
+                    <div class="fluxo-item">
+                        <div class="fluxo-box analise-fase">
+                            <h4>4. Análise Final</h4>
+                            <p>Regime inicial, substituição e sursis</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card substituicoes-card">
+                    <div class="card__body">
+                        <h3><i class="fas fa-exchange-alt"></i> Substituições e Benefícios</h3>
+                        <div class="beneficios-grid">
+                            <div class="beneficio-item">
+                                <h4>Penas Alternativas</h4>
+                                <p>Substituição por restritivas de direitos</p>
+                            </div>
+                            <div class="beneficio-item">
+                                <h4>Sursis</h4>
+                                <p>Suspensão condicional da pena</p>
+                            </div>
+                            <div class="beneficio-item">
+                                <h4>Regime Inicial</h4>
+                                <p>Definição do regime de cumprimento</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Quiz -->
+            <section id="quiz" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-question-circle"></i> Quiz Interativo</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="quiz">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="quiz-container">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar">
+                            <div class="quiz-progress-fill" id="quiz-progress"></div>
+                        </div>
+                        <span id="quiz-counter">Questão 1 de 6</span>
+                    </div>
+
+                    <div class="quiz-question" id="quiz-question">
+                        <h3 id="question-text"></h3>
+                        <div class="quiz-options" id="quiz-options">
+                        </div>
+                        <div class="quiz-feedback" id="quiz-feedback"></div>
+                        <div class="quiz-controls">
+                            <button id="quiz-next" class="btn btn--primary hidden">Próxima Questão</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-result hidden" id="quiz-result">
+                        <h3>Resultado Final</h3>
+                        <div class="quiz-score" id="quiz-score"></div>
+                        <button id="quiz-start-over" class="btn btn--primary">Refazer Quiz</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Resumo -->
+            <section id="resumo" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-clipboard-check"></i> Resumo Final</h2>
+                    <button class="btn btn--outline btn--sm complete-btn" data-section="resumo">
+                        <i class="fas fa-check"></i> Marcar como Concluído
+                    </button>
+                </div>
+
+                <div class="resumo-container">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3><i class="fas fa-lightbulb"></i> Pontos-Chave</h3>
+                            <ul class="key-points">
+                                <li><strong>Pena:</strong> Sanção penal aplicada pelo Estado ao culpado pela prática de infração penal</li>
+                                <li><strong>Finalidades:</strong> Teorias absolutista (retribuição), relativista (prevenção) e mista (art.59 CP)</li>
+                                <li><strong>Princípios:</strong> L.P.I.P.H.N - Legalidade, Personalidade, Individualização, Proporcionalidade, Humanização, Ne bis in idem</li>
+                                <li><strong>Espécies:</strong> Privativa de liberdade, restritiva de direitos e multa</li>
+                                <li><strong>Penas Proibidas:</strong> Morte (salvo guerra), perpétua, trabalhos forçados, banimento, cruéis</li>
+                                <li><strong>Dosimetria:</strong> Método trifásico de Nelson Hungria - pena-base, intermediária e definitiva</li>
+                                <li><strong>Fases:</strong> Fixação → Intermediária → Definitiva → Análise (regime, substituição, sursis)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="completion-status">
+                        <h3>Status de Conclusão</h3>
+                        <div class="completion-items" id="completion-status">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Botão voltar ao topo -->
+    <button class="back-to-top hidden" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Botões de navegação -->
+    <div class="navigation-buttons">
+        <button class="btn btn--outline" id="prev-section">
+            <i class="fas fa-chevron-left"></i> Anterior
+        </button>
+        <button class="btn btn--primary" id="next-section">
+            Próximo <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Teoria Geral da Pena - Material de Estudo. Desenvolvido para fins educacionais.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
